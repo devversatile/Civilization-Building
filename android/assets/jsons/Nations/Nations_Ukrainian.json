@@ -12,7 +12,7 @@
 		startIntroPart2: "But is Babylon indeed gone forever, great Nebuchadnezzar? Your people look to you to bring the empire back to life once more. Will you accept the challenge? Will you build a civilization that will stand the test of time?",
 
 		declaringWar:"Демони хочуть крові воїнів!",
-		attacked:"Що ж, гадаю, ви знаєте що робити.",
+		attacked:"Що ж, сподіваюсь, ви знаєте, що ви робите.",
 		defeated:"Це кінець. Сподіваюсь, тепер я піду на покій, востаннє.",
 		introduction:"Ви справжній чи ні?",
 
@@ -26,7 +26,7 @@
 		hateNo:["Ні!","Звісно, ні.","Неприпустимо!"],
 		hateYes:["ТАК!"],
 
-		afterPeace:"Foolish, foolish – letting me live.",
+		afterPeace:"Нерозумно. Нерозумно - залишити мене живим.",
 		tradeRequest:"Здається, сенс вашого існування – укласти цю угоду зі мною.",
 
 		outerColor:[27,53,63],
@@ -50,12 +50,12 @@
 
 		declaringWar:"Ти - завада на моєму шляху. Тому я мушу знищити тебе."
 		attacked:"Власне, я занадто втомився від миру."
-		defeated:"You have somehow become my undoing! What kind of beast are you?"
+		defeated:"Ти якимось чином зпромігся мого знищення! Що ти за тварина така?"
 		introduction:"Привіт незнайомець! Я Олександр, син королів та внук богів!"
 
 		neutralHello:"Вітаю!"
 		neutralLetsHearIt:["Вітаю.","Продовжуйте.","Так?","Приходь."]
-		neutralNo:["Ми відхиляєм.","Звісно, ні.","Ми не згодні."]
+		neutralNo:["Ми відхиляємо.","Звісно, ні.","Ми не згодні."]
 		neutralYes:["Звісно.","Вельми.","Дуже добре!"]
 
 		hateHello:"Що?"
@@ -86,7 +86,7 @@
 
 		declaringWar:"Ви більше ніколи не зможете мене потурбувати. Іди назустріч Ямі."
 		attacked:"Дурень! Я вас знищу!"
-		defeated:"Ви зарекомендували себе як хитрий та грамотний противник. Вітаю вас з перемогою."
+		defeated:"Ви зарекомендували себе як хитрий та грамотний суперник. Вітаю вас з перемогою."
 		introduction:"Вітаю, я імператриця У Цзетянь. Китай бажає миру та розвитку. Не турбуйте нас, і ми не турбуватимемо вас."
 
 		neutralHello:"Як справи?"
@@ -123,7 +123,7 @@
 
 		declaringWar:"Ви — шкідник на цій планеті! Приготуйтесь до знищення!",
 		attacked:"Ти дурень, який викликає лише жалість. Вам, та вашій гидкій цивілізації скоро прийде кінець!",
-		defeated:"Strike me down and my soul will torment yours forever – you have won nothing.",
+		defeated:"Знищи мене і мій дух буде переслідувати тебе довічно – ти нічого не виграв.",
 		introduction:"Вітаю, Я - бог Рамсес. Я живе втілення Єгипту, мати і батько всіх цивілізацій.",
 
 		neutralHello:"Доброго дня.",
@@ -145,7 +145,7 @@
 		unique:"+20% production towards Wonder construction",
 		cities:["Тибет","Мемфіс","Геліополь","Елефантина","Александрія","Пер-Рамсес","Гіза","Бібл","Амарна","Ієраконполіс",
 			"Абідос","Асьют","Аваріс","Лішт","Буто","Едфу","Піфом","Бусиріс","Кахун","Атрибіс",
-			"Мендес","Elashmunein","Таніст","Бубастіс","Орикс","Себенніт","Ахмім","Карнак","Луксор","Ель Каб"]
+			"Мендес","Аль-Ашмунін","Таніст","Бубастіс","Орикс","Себенніт","Ахмім","Карнак","Луксор","Ель Каб"]
 	},
 	{
 		name:"England",
@@ -181,8 +181,8 @@
 		uniqueName:"Сонце ніколи не заходить"
 		unique:"+2 пересування для кожного морського підрозділу"
 		cities:["Лондон","Йорк","Ноттінгем","Гастінгс","Кентербері","Ковентрі","Ворвік","Ньюкасл-апон-Тайн","Оксфорд","Ліверпуль",
-			"Dover","Brighton","Norwich","Leeds","Reading","Birmingham","Richmond","Exeter","Кембрідж","Gloucester",
-			"Манчестер","Bristol","Leicester","Carlisle","Ipswich","Portsmouth","Berwick","Bath","Mumbles","Southampton"]
+			"Dover","Brighton","Норвік","Лідс","Reading","Birmingham","Richmond","Exeter","Кембрідж","Gloucester",
+			"Манчестер","Брістоль","Leicester","Carlisle","Ipswich","Portsmouth","Berwick","Bath","Mumbles","Southampton"]
 	},
 	{
 		name:"France",
@@ -232,7 +232,7 @@
 		startIntroPart2: "Catherine, your people look to you to bring forth glorious days for Russia and her people, to revitalize the land and recapture the wonder of the Enlightenment. Will you lead your people once more into greatness? Can you build a civilization that will stand the test of time?"
 
 		declaringWar:"Ви поводили себе дуже погано, вам це відомо. Тепер настав час відповідати за свої гріхи.",
-		attacked:"Ви помилилися моєю пристрастю до слабкості, ви пошкодуєте про це."
+		attacked:"Ви помилково сприйняли мою пристрасть за слабкість, ви пошкодуєте про це."
 		defeated:"Ми зазнали поразки, тому це робить мене твоїм в'язнем. Я думаю, є гірші долі."
 		introduction:"Вітаю тебе, незнайомець! Якщо ви настільки розумні і тактовні, наскільки ви привабливі, ми будемо чудово ладити."
 
@@ -254,8 +254,8 @@
 		uniqueName:"Сибірське багатство"
 		unique:"Стратегічні ресурси забезпечують виробництво +1, а коні, залізні та уранові ресурси забезпечують подвійну кількість",
 		cities:["Москва","Ст. Петербург","Новгород","Ростов","Ярославль","Єкатеринбург","Якутськ","Владивосток","Смоленськ","Оренбург",
-			"Красноярськ","Хабаровськ","Брянськ","Твер","Новосибірськ","Магадан","Мурманьк","Іркутськ","Chita","Самара",
-			"Архангельск","Челябинськ","Tobolsk","Vologda","Омськ","Астрахань","Курськ","Саратов","Tula","Vladimir"]
+			"Красноярськ","Хабаровськ","Брянськ","Тверь","Новосибірськ","Магадан","Мурманськ","Іркутськ","Чита","Самара",
+			"Архангельск","Челябінськ","Тобольск","Вологда","Омськ","Астрахань","Курськ","Саратов","Тула","Володимир"]
 	},
 	{
 		name:"Rome",
@@ -1424,7 +1424,7 @@
 	},
 	{
 		name:"Helsinki",
-    translatedName:"Хельсінкі",
+    translatedName:"Гельсінкі",
 		adjective:["Helsinki"],
 		cityStateType:"Maritime",
 
@@ -1435,7 +1435,7 @@
 
 		outerColor:[0, 0, 0],
 		innerColor:[255,178,102],
-		cities:["Хельсінки"]
+		cities:["Гельсінкі"]
 	},
 
 
